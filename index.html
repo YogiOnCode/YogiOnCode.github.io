@@ -64,7 +64,7 @@
   <div class="wrap reveal">
     <p class="eyebrow">01 · In numbers</p>
     <div class="stats">
-      <div class="stat"><div class="num">3×</div><div class="label">quarters in a row as OKR owner (100%, then 85%+)</div></div>
+      <div class="stat"><div class="num">3×</div><div class="label">quarters in a row responsible for our product's main goals</div></div>
       <div class="stat"><div class="num">2</div><div class="label">inspection systems designed from scratch and installed on the factory floor</div></div>
       <div class="stat"><div class="num">99.9%</div><div class="label">uptime of the sorting station I built</div></div>
       <div class="stat"><div class="num">5</div><div class="label">countries lived and worked in</div></div>
@@ -79,7 +79,7 @@
       <h2>How I got here</h2>
       <p><b>Hardware first.</b> I studied Electronics and Instrumentation in Coimbatore, India, and spent my first year in industry on a non-contact thermal screener built during COVID. I have liked hardware and software together ever since.</p>
       <p><b>Europe and autonomous systems.</b> An EIT Digital dual master's took me through Budapest, Rennes and Trento, with a minor in Innovation and Entrepreneurship, where my team won Best Entrepreneurial Team. At Volvo Group and Chalmers I built the backend that turns raw routes into a road model for truck energy simulation.</p>
-      <p><b>Owning systems in production.</b> At Machinify in Budapest I designed and shipped two inspection systems from scratch, then installed them on the factory floor and trained the operators who run them. At hello again in Linz I build the plugin that reads receipts from any cash register, and I have owned our team's OKRs three quarters in a row.</p>
+      <p><b>Owning systems in production.</b> At Machinify in Budapest I designed and shipped two inspection systems from scratch, then installed them on the factory floor and trained the operators who run them. At hello again in Linz I lead the integration between shops' cash registers and a loyalty platform, from the first sales check to daily support.</p>
       <p class="muted mono" style="font-size:13px">India · Hungary · Italy · Sweden · Austria</p>
     </div>
 
@@ -88,9 +88,9 @@
         <div class="commit-meta"><span class="hash">a4f9e21</span><span>01/2026 – now</span><span class="tag">HEAD → main</span></div>
         <h3>Software Engineer @ hello again, Linz</h3>
         <ul class="dli">
-          <li><b>Designed</b>an offline-first receipt pipeline for a .NET POS plugin on tills as small as 32-bit Windows 7.</li>
-          <li><b>Led</b>OKR owner three quarters in a row; RFC author for moving receipt processing in-house.</li>
-          <li><b>Impact</b>receipts survive offline periods; support asks a production AI agent instead of one laptop.</li>
+          <li><b>Designed</b>software that sits beside a shop's cash register and connects it to the loyalty platform.</li>
+          <li><b>Led</b>the integration from sales check to rollout and support, working with clients, vendors and colleagues.</li>
+          <li><b>Impact</b>shops keep the system they already use; support finds causes faster with an AI assistant.</li>
         </ul>
       </li>
       <li class="commit">
@@ -130,36 +130,32 @@
     <div class="reveal">
       <p class="eyebrow">03 · Selected work</p>
       <h2>Systems I designed and shipped</h2>
-      <p class="lead">The short version of each. The case studies hold the architecture, the trade-offs and the failure modes.</p>
+      <p class="lead">What each one does, in plain words, and the engineering behind it.</p>
     </div>
 
     <div class="cards">
-      <!-- HIDDEN (temporary): hello again receipts card. Remove this comment wrapper to restore.
-      <a class="card featured reveal" href="projects/hello-again.html">
-        <div class="card-media">
-          <div class="arch" aria-hidden="true">
-            <svg viewBox="0 0 545 260">
-              <rect x="10" y="30" width="140" height="56" rx="8"/><text x="22" y="54">Any cash register</text><text class="sub" x="22" y="72">print · file · screen · UI</text>
-              <rect class="hot" x="10" y="150" width="140" height="70" rx="8"/><text x="22" y="174">POS plugin</text><text class="sub" x="22" y="192">.NET 6 · WPF · Win32</text><text class="sub" x="22" y="208">offline journal</text>
-              <rect class="hot" x="200" y="150" width="150" height="70" rx="8"/><text x="212" y="174">Receipt pipeline</text><text class="sub" x="212" y="192">Python · Celery</text><text class="sub" x="212" y="208">rules first, LLM fallback</text>
-              <rect x="200" y="30" width="150" height="56" rx="8"/><text x="212" y="54">Config builder</text><text class="sub" x="212" y="72">Vue · test before save</text>
-              <rect class="hot" x="390" y="30" width="145" height="56" rx="8"/><text x="402" y="54">Fleet dashboard</text><text class="sub" x="402" y="72">Cloud Run · IAP</text>
-              <rect class="hot" x="390" y="150" width="145" height="70" rx="8"/><text x="402" y="174">AI support agent</text><text class="sub" x="402" y="192">Claude · read-only</text><text class="sub" x="402" y="208">cost cap · audit</text>
-              <path d="M80 86 V150"/><path d="M150 185 H200"/><path d="M275 86 V150"/><path d="M350 58 H390"/><path d="M462 86 V150"/>
-              <text class="lbl" x="88" y="124">capture</text><text class="lbl" x="156" y="178">sync</text>
-            </svg>
-          </div>
-          <span class="mock-label">Architecture sketch · real UI under NDA</span>
+      <article class="card flow-card reveal">
+        <div class="chips"><span class="chip">hello again</span><span class="chip plain">2026 – now</span><span class="chip plain">POS integration</span></div>
+        <h3>Connecting cash registers without changing them</h3>
+        <p>I lead the integration between shops' cash registers and the hello again loyalty platform. Our software sits quietly beside the client's own system and captures each sale through several methods, so nothing the shop already uses has to change. I look after it from the first sales check to daily support.</p>
+        <ol class="pos-flow" aria-label="From sales to operations">
+          <li><small>01 sales</small><b>Check</b><span>I build the diagnostic tool Sales uses to see if, and how, a cash register can be connected.</span></li>
+          <li><small>02 clients</small><b>Plan</b><span>I talk to clients and cash register vendors and choose the right way to integrate.</span></li>
+          <li><small>03 rollout</small><b>Go live</b><span>I help install and set up the software at client sites until sales come through.</span></li>
+          <li><small>04 operations</small><b>Monitor</b><span>Dashboards and daily alerts show which shops need attention.</span></li>
+          <li><small>05 support</small><b>Resolve</b><span>I work with customer support, with an AI assistant that speeds up finding the cause.</span></li>
+        </ol>
+        <div class="pos-build">
+          <p>ls what-i-build/</p>
+          <dl>
+            <div><dt>desktop</dt><dd>C#, .NET, WPF, offline-first</dd></div>
+            <div><dt>backend</dt><dd>Python, REST APIs, async processing</dd></div>
+            <div><dt>dashboard</dt><dd>Vue, FastAPI, Google Cloud</dd></div>
+            <div><dt>ai-support</dt><dd>LLM agent with guardrails</dd></div>
+          </dl>
         </div>
-        <div class="card-body">
-          <div class="chips"><span class="chip">hello again</span><span class="chip plain">2026 – now</span></div>
-          <h3>Receipts from any cash register</h3>
-          <p>A .NET plugin that sits beside retail POS systems it has never seen, captures each sale, keeps working offline on 32-bit Windows 7 tills, and feeds a receipt pipeline I moved in-house. Plus the fleet dashboard and a production AI support agent.</p>
-          <div class="chips"><span class="chip plain">C# · WPF · Win32</span><span class="chip plain">Python · Vue</span><span class="chip plain">GCP</span><span class="chip plain">Claude</span></div>
-          <span class="more">Project details →</span>
-        </div>
-      </a>
-      END HIDDEN -->
+        <p class="foot">Internals are confidential. Happy to talk about my approach.</p>
+      </article>
 
       <a class="card reveal" href="projects/foil-inspection.html">
         <div class="card-media"><img src="assets/industrial/foil-v2-inspection.webp" alt="v2 inspection HMI in Hungarian flagging a defect on a blister foil, camera feed blurred" loading="lazy"></div>
@@ -215,27 +211,27 @@
       <div class="pillar">
         <div class="pillar-name">C# / .NET<small>first choice</small></div>
         <div><p>Real-time pipelines and long-running Windows services that must not crash the machine they run on.</p>
-          <div class="proof"><span class="chip plain">Machinify · .NET 8 sender/receiver</span><span class="chip plain">hello again · POS plugin, offline journal, Win32 spooler</span></div></div>
+          <div class="proof"><span class="chip plain">Machinify · .NET 8 sender/receiver</span><span class="chip plain">hello again · POS integration</span></div></div>
       </div>
       <div class="pillar">
         <div class="pillar-name">WPF / desktop<small>what people touch</small></div>
         <div><p>Operator and cashier screens in MVVM, built for touch, small machines and people under time pressure.</p>
-          <div class="proof"><span class="chip plain">Machinify · SCADA-style HMI</span><span class="chip plain">hello again · wallet and registration UIs</span></div></div>
+          <div class="proof"><span class="chip plain">Machinify · SCADA-style HMI</span><span class="chip plain">hello again · cashier screens</span></div></div>
       </div>
       <div class="pillar">
         <div class="pillar-name">Integration<small>systems I don't own</small></div>
-        <div><p>Connecting to software and machines I can't change: POS systems with no API, PLCs over TCP/IP, third-party and LLM APIs. Every link is bounded, retried and safe to repeat.</p>
-          <div class="proof"><span class="chip plain">hello again · any-vendor POS capture, receipt API</span><span class="chip plain">Machinify · Siemens S7 over TCP/IP, 99.9% uptime</span><span class="chip plain">Volvo · HERE Maps API pipeline</span></div></div>
+        <div><p>Connecting to software and machines I can't change: cash registers, PLCs over TCP/IP, third-party and LLM APIs. Every link is bounded, retried and safe to repeat.</p>
+          <div class="proof"><span class="chip plain">hello again · cash registers, REST APIs</span><span class="chip plain">Machinify · Siemens S7 over TCP/IP, 99.9% uptime</span><span class="chip plain">Volvo · HERE Maps API pipeline</span></div></div>
       </div>
       <div class="pillar">
         <div class="pillar-name">Security<small>built in, not bolted on</small></div>
-        <div><p>Role-based access and audit trails in a regulated plant; least-privilege cloud services; logs that never hold what a cashier types.</p>
-          <div class="proof"><span class="chip plain">Machinify · RBAC, audit trails</span><span class="chip plain">hello again · IAP, secrets at the source</span><span class="chip plain">Clayo · pre-launch audit</span></div></div>
+        <div><p>Role-based access and audit trails in a regulated plant; least-privilege cloud services; privacy built into the logs.</p>
+          <div class="proof"><span class="chip plain">Machinify · RBAC, audit trails</span><span class="chip plain">Clayo · pre-launch audit</span></div></div>
       </div>
       <div class="pillar">
         <div class="pillar-name">AI<small>with guardrails</small></div>
-        <div><p>A production Claude agent with a cost ceiling, turn cap and audit trail; LLM extraction that only runs when rules fail; Claude Code and Copilot in my daily work, with every change reviewed.</p>
-          <div class="proof"><span class="chip plain">hello again · support agent, AI PR reviewer</span><span class="chip plain">Machinify · VGG16 defect models</span></div></div>
+        <div><p>An LLM agent in production that helps a support team, with clear limits on what it may do; Claude Code and Copilot in my daily work, with every change reviewed.</p>
+          <div class="proof"><span class="chip plain">hello again · support assistant</span><span class="chip plain">Machinify · VGG16 defect models</span></div></div>
       </div>
     </div>
   </div>
@@ -267,7 +263,7 @@
       <div class="recog">
         <h3>Leadership</h3>
         <ul>
-          <li>OKR owner at hello again, three quarters in a row <span>· Q2 100% · Q3 85%+</span></li>
+          <li>Lead the POS integration work at hello again <span>· from sales check to support</span></li>
           <li>Student Ambassador, EIT Digital Master School <span>· 2023–24</span></li>
           <li>Best Entrepreneurial Team, Rennes <span>· pitched an "Airbnb for GPUs"</span></li>
           <li>Field Application Engineer at Machinify <span>· on-site rollout, operator training</span></li>

@@ -144,6 +144,24 @@
           <div><dt>POS terminals connected</dt><dd>~500</dd></div>
           <div><dt>automatic check for missing sales</dt><dd>Daily</dd></div>
         </dl>
+        <ol class="pos-flow" aria-label="From sales to operations">
+          <li><small>01 sales</small><b>Check</b><span>I build the diagnostic tool Sales uses to see if, and how, a cash register can be connected.</span></li>
+          <li><small>02 clients</small><b>Plan</b><span>I talk to clients and cash register vendors and choose the right way to integrate.</span></li>
+          <li><small>03 rollout</small><b>Go live</b><span>I help install and set up the software at client sites until sales come through.</span></li>
+          <li><small>04 operations</small><b>Monitor</b><span>Dashboards and daily alerts show which shops need attention.</span></li>
+          <li><small>05 support</small><b>Resolve</b><span>I work with customer support, with an AI assistant that speeds up finding the cause.</span></li>
+        </ol>
+        <div class="pos-build">
+          <p>ls what-i-build/</p>
+          <dl>
+            <div><dt>desktop</dt><dd>C#, .NET, WPF, offline-first</dd></div>
+            <div><dt>backend</dt><dd>Python, REST APIs, async processing</dd></div>
+            <div><dt>dashboard</dt><dd>Vue, FastAPI, Google Cloud</dd></div>
+            <div><dt>ai-support</dt><dd>LLM agent with guardrails</dd></div>
+          </dl>
+        </div>
+        <details class="pos-more">
+          <summary>See an example: finding a till that stopped sending sales</summary>
         <figure class="pos-view">
           <div class="pv-bar"><b>Shop 014</b><span>Till 2</span><em>Needs attention</em></div>
           <div class="pv-body">
@@ -170,22 +188,7 @@
           </div>
           <figcaption>Anomaly detection learns what is normal for each till and weekday. An AI assistant then helps support find the cause. Simplified view with sample data.</figcaption>
         </figure>
-        <ol class="pos-flow" aria-label="From sales to operations">
-          <li><small>01 sales</small><b>Check</b><span>I build the diagnostic tool Sales uses to see if, and how, a cash register can be connected.</span></li>
-          <li><small>02 clients</small><b>Plan</b><span>I talk to clients and cash register vendors and choose the right way to integrate.</span></li>
-          <li><small>03 rollout</small><b>Go live</b><span>I help install and set up the software at client sites until sales come through.</span></li>
-          <li><small>04 operations</small><b>Monitor</b><span>Dashboards and daily alerts show which shops need attention.</span></li>
-          <li><small>05 support</small><b>Resolve</b><span>I work with customer support, with an AI assistant that speeds up finding the cause.</span></li>
-        </ol>
-        <div class="pos-build">
-          <p>ls what-i-build/</p>
-          <dl>
-            <div><dt>desktop</dt><dd>C#, .NET, WPF, offline-first</dd></div>
-            <div><dt>backend</dt><dd>Python, REST APIs, async processing</dd></div>
-            <div><dt>dashboard</dt><dd>Vue, FastAPI, Google Cloud</dd></div>
-            <div><dt>ai-support</dt><dd>LLM agent with guardrails</dd></div>
-          </dl>
-        </div>
+        </details>
         <p class="foot">Internals are confidential. Happy to talk about my approach.</p>
       </article>
 
